@@ -1,0 +1,14 @@
+# IDE and editor files
+.vscode/
+
+# Node modules (lab instructions say "no npm packages" but they are present)
+node_modules/
+package.json
+package-lock.json
+
+# Unrelated files and drafts
+drafts/
+Lab1_NodeJS_ETL_Manual.pdf
+
+# Output artifacts
+output.csv
